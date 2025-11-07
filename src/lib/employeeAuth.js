@@ -33,8 +33,8 @@ async function ensureSeeded() {
 
   const seeded = [];
   for (const emp of plainEmployees) {
-    const salt = await bcrypt.genSalt(12);        // 🔐 salting
-    const hash = await bcrypt.hash(emp.password, salt); // 🔐 hashing
+    const salt = await bcrypt.genSalt(12);        //  salting
+    const hash = await bcrypt.hash(emp.password, salt); // hashing
     seeded.push({
       id: crypto.randomUUID(),
       fullName: emp.fullName,

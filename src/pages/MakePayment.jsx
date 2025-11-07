@@ -61,7 +61,7 @@ export default function MakePayment() {
 
   return (
     <>
-      {/* ✅ Full-page gradient background */}
+      {/*  Full-page gradient background */}
       <div className="fixed inset-0 -z-10 bg-gradient-to-br from-gray-900 via-[#1a1a1a] to-teal-900" />
 
       {/* Main content */}

@@ -3,10 +3,10 @@ export default function Success() {
 
   return (
     <>
-      {/* ✅ Full-page gradient background */}
+      {/*  Full-page gradient background */}
       <div className="fixed inset-0 -z-10 bg-gradient-to-br from-gray-900 via-[#1a1a1a] to-teal-900" />
 
-      {/* ✅ Centered layout */}
+      {/* Centered layout */}
       <main className="fixed inset-0 grid place-items-center px-4 pt-24 pb-12 overflow-hidden">
         <section
           className="w-full max-w-3xl rounded-lg border border-white/10
@@ -15,7 +15,7 @@ export default function Success() {
           {tx ? (
             <>
               <h2 className="text-2xl font-semibold text-white mb-6">
-                Payment Submitted ✅
+                Payment Submitted 
               </h2>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-white/90 justify-center">

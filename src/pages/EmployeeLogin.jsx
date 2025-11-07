@@ -14,7 +14,7 @@ export default function EmployeeLogin() {
     e.preventDefault();
     setMsg("");
     try {
-      // ✅ Whitelist employee input using your existing Zod + RegEx schemas
+      //  Whitelist employee input using your existing Zod + RegEx schemas
       emailSchema.parse(form.email);
       passwordSchema.parse(form.password);
 

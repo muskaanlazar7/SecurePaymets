@@ -48,7 +48,7 @@ function Nav() {
           💳 SecurePay
         </Link>
         <nav className="flex items-center gap-6">
-          {/* ⭐ Always visible link to employee portal (no registration) */}
+          {/*  Always visible link to employee portal (no registration) */}
           <Link
             className="text-white/90 hover:text-teal-400 transition-colors"
             to="/employee/login"
@@ -153,7 +153,7 @@ export default function App() {
             }
           />
 
-          {/* ⭐ Employee routes */}
+          {/*  Employee routes */}
           <Route path="/employee/login" element={<EmployeeLogin />} />
           <Route
             path="/employee/dashboard"

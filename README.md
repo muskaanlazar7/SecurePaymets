@@ -197,6 +197,13 @@ Base directory	(leave blank)
 _redirects
 /* /index.html 200
 
+## Live Deployment
+The SecurePay Portal is deployed on Netlify and can be accessed here:  
+ [https://securepay-portal.netlify.app](https://securepay-portal.netlify.app)
+
+This site is automatically built and deployed from the GitHub repository 
+using Netlify’s continuous integration pipeline.
+
 _headers
 /*
   X-Frame-Options: DENY

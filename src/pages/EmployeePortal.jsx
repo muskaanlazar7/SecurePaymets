@@ -13,7 +13,7 @@ export default function EmployeePortal() {
   const [selectedIds, setSelectedIds] = useState([]);
   const [showConfirm, setShowConfirm] = useState(false);
 
-  // 🔐 Protect route – only employees with a session can view
+  //  Protect route – only employees with a session can view
   useEffect(() => {
     const emp = getCurrentEmployee();
     if (!emp) {

@@ -14,7 +14,7 @@ export default function Verify2FA() {
 
       const hasPendingPayment = sessionStorage.getItem("sp_last_tx");
       if (hasPendingPayment) {
-        // 🔐 Payment 2FA flow
+        //  Payment 2FA flow
         const savedCode = sessionStorage.getItem("sp_current_2fa");
         if (!savedCode || code !== savedCode) {
           throw new Error("Incorrect code.");
@@ -24,7 +24,7 @@ export default function Verify2FA() {
         sessionStorage.removeItem("sp_current_2fa");
         nav("/success");
       } else {
-        // 🔐 Login 2FA flow
+        //  Login 2FA flow
         verify2fa(code);
         nav("/dashboard");
       }
